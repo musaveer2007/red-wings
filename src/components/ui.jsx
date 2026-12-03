@@ -113,9 +113,9 @@ export function BackToTop() {
           animate={{ opacity: 1, y: 0 }}
           exit={{ opacity: 0, y: 16 }}
           onClick={() => window.scrollTo({ top: 0, behavior: 'smooth' })}
-          className="fixed bottom-5 right-5 z-40 grid size-12 cursor-pointer place-items-center border-2 border-gold bg-red text-white shadow-2xl transition hover:bg-gold hover:text-ink"
+          className="fixed bottom-4 right-4 z-40 grid size-10 cursor-pointer place-items-center border-2 border-gold bg-red text-white shadow-2xl transition hover:bg-gold hover:text-ink sm:bottom-5 sm:right-5 sm:size-12"
         >
-          <ArrowUp size={22} />
+          <ArrowUp size={20} />
         </motion.button>
       )}
     </AnimatePresence>

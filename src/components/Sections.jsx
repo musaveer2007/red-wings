@@ -9,7 +9,6 @@ import {
   ArrowRight,
   Navigation,
   Star,
-  Sparkles,
   X,
   ChevronLeft,
   ChevronRight,
@@ -26,19 +25,19 @@ import { BTN, Food, Logo, Reveal, fmt } from './ui'
 const SectionHeading = ({ eyebrow, title, subtitle, light = true }) => (
   <div>
     {eyebrow && (
-      <p className="font-display text-base uppercase tracking-[0.22em] text-gold sm:text-lg">
+      <p className="font-display text-xs uppercase tracking-[0.18em] text-gold min-[360px]:text-sm sm:text-lg sm:tracking-[0.22em]">
         {eyebrow}
       </p>
     )}
     <h2
-      className={`mt-1 font-display text-4xl uppercase leading-[0.94] sm:text-5xl md:text-6xl ${
+      className={`mt-1 font-display text-3xl uppercase leading-[0.94] min-[360px]:text-4xl sm:text-5xl md:text-6xl ${
         light ? 'text-white' : 'text-ink'
       }`}
     >
       {title}
     </h2>
     {subtitle && (
-      <p className={`mt-3 max-w-2xl text-base sm:text-lg ${light ? 'text-white/75' : 'text-ink/80'}`}>
+      <p className={`mt-3 max-w-2xl text-sm sm:text-base md:text-lg ${light ? 'text-white/75' : 'text-ink/80'}`}>
         {subtitle}
       </p>
     )}
@@ -50,7 +49,7 @@ export function Hero() {
   return (
     <section
       id="home"
-      className="relative overflow-hidden bg-ink pb-16 pt-24 text-white sm:pt-28 md:pb-24 md:pt-32"
+      className="relative overflow-hidden bg-ink pb-14 pt-20 text-white sm:pt-28 md:pb-24 md:pt-32"
     >
       {/* Dramatic black & red street-food angled backdrop */}
       <div
@@ -63,21 +62,21 @@ export function Hero() {
         className="pointer-events-none absolute -left-24 top-20 size-80 rounded-full bg-red/20 blur-3xl"
       />
 
-      <div className="relative mx-auto grid max-w-7xl items-center gap-10 px-4 sm:px-6 lg:grid-cols-12 lg:gap-8">
+      <div className="relative mx-auto grid max-w-7xl items-center gap-8 px-4 sm:gap-10 sm:px-6 lg:grid-cols-12 lg:gap-8">
         <div className="lg:col-span-6">
           <motion.div
             initial={{ opacity: 0, x: -16 }}
             animate={{ opacity: 1, x: 0 }}
-            className="inline-flex items-center gap-2 border border-gold/50 bg-red px-4 py-1.5 font-display text-sm uppercase tracking-[0.22em] text-white"
+            className="inline-flex items-center gap-2 border border-gold/50 bg-red px-3.5 py-1.5 font-display text-xs uppercase tracking-[0.2em] text-white sm:px-4 sm:text-sm sm:tracking-[0.22em]"
           >
-            <Flame size={16} className="text-gold" /> RED WINGS • IT&apos;S FRIED
+            <Flame size={15} className="text-gold" /> RED WINGS • IT&apos;S FRIED
           </motion.div>
 
           <motion.h1
             initial={{ opacity: 0, y: 26 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.55, delay: 0.08 }}
-            className="mt-5 font-display text-5xl uppercase leading-[0.96] tracking-tight sm:text-6xl md:text-7xl lg:text-[4.8rem]"
+            className="mt-4 font-display text-[2.65rem] uppercase leading-[0.95] tracking-tight min-[360px]:text-5xl sm:mt-5 sm:text-6xl md:text-7xl lg:text-[4.8rem]"
           >
             IT&apos;S FRIED. <br />
             <span className="text-red">IT&apos;S FRESH.</span> <br />
@@ -89,37 +88,37 @@ export function Hero() {
             animate={{ opacity: 1, y: 0 }}
             transition={{ delay: 0.2 }}
           >
-            <p className="mt-5 max-w-lg text-lg text-white/90 sm:text-xl">
+            <p className="mt-4 max-w-lg text-base text-white/90 sm:mt-5 sm:text-xl">
               Big crunch. Bold flavours. Unforgettable street food.
             </p>
 
-            <div className="mt-8 flex flex-wrap gap-3.5">
+            <div className="mt-6 flex flex-wrap gap-3 sm:mt-8 sm:gap-3.5">
               <a
                 href="#menu"
-                className={`${BTN} bg-red text-white hover:bg-white hover:text-ink`}
+                className={`${BTN} bg-red px-5 text-base text-white hover:bg-white hover:text-ink sm:px-7 sm:text-lg`}
               >
-                Explore Our Menu <ArrowRight size={20} />
+                Explore Our Menu <ArrowRight size={19} />
               </a>
               <a
                 href="#location"
-                className={`${BTN} bg-gold text-ink hover:bg-white`}
+                className={`${BTN} bg-gold px-5 text-base text-ink hover:bg-white sm:px-7 sm:text-lg`}
               >
-                <MapPin size={19} /> Find Our Truck
+                <MapPin size={18} /> Find Our Truck
               </a>
             </div>
 
-            <div className="mt-10 grid max-w-md grid-cols-3 gap-4 border-t border-white/15 pt-6">
+            <div className="mt-8 grid max-w-md grid-cols-3 gap-2.5 border-t border-white/15 pt-5 sm:mt-10 sm:gap-4 sm:pt-6">
               <div>
                 <p className="font-display text-2xl text-gold sm:text-3xl">8</p>
-                <p className="text-xs uppercase tracking-wider text-white/70">Menu Categories</p>
+                <p className="text-[11px] uppercase tracking-wider text-white/70 sm:text-xs">Menu Categories</p>
               </div>
               <div>
                 <p className="font-display text-2xl text-gold sm:text-3xl">₹70+</p>
-                <p className="text-xs uppercase tracking-wider text-white/70">Counter Prices</p>
+                <p className="text-[11px] uppercase tracking-wider text-white/70 sm:text-xs">Counter Prices</p>
               </div>
               <div>
                 <p className="font-display text-2xl text-gold sm:text-3xl">HOT</p>
-                <p className="text-xs uppercase tracking-wider text-white/70">Walk-Up Fresh</p>
+                <p className="text-[11px] uppercase tracking-wider text-white/70 sm:text-xs">Walk-Up Fresh</p>
               </div>
             </div>
           </motion.div>
@@ -127,7 +126,13 @@ export function Hero() {
 
         {/* Focal Crispy Fried Chicken Photography */}
         <div className="relative mx-auto w-full max-w-xl lg:col-span-6">
-          <div className="relative mx-auto aspect-square w-full max-w-[500px]">
+          {/* Mobile & Tablet crimson accent framing matching desktop red-and-black aesthetic */}
+          <div
+            aria-hidden
+            className="pointer-events-none absolute -inset-x-4 bottom-2 top-6 bg-red lg:hidden"
+            style={{ clipPath: 'polygon(8% 0, 100% 0, 100% 100%, 0% 100%)' }}
+          />
+          <div className="relative mx-auto aspect-square w-full max-w-[360px] sm:max-w-[460px] lg:max-w-[500px]">
             <motion.div
               initial={{ opacity: 0, scale: 0.94 }}
               animate={{ opacity: 1, scale: 1 }}
@@ -140,7 +145,7 @@ export function Hero() {
             <motion.div
               animate={{ y: [0, -8, 0] }}
               transition={{ repeat: Infinity, duration: 5.4, ease: 'easeInOut' }}
-              className="absolute -bottom-2 left-0 w-[37%] border-4 border-white bg-charcoal shadow-2xl"
+              className="absolute -bottom-2 left-0 w-[37%] border-[3px] border-white bg-charcoal shadow-2xl sm:border-4"
             >
               <Food imageKey="heroBurger" priority className="aspect-square w-full" />
             </motion.div>
@@ -148,7 +153,7 @@ export function Hero() {
             <motion.div
               animate={{ y: [0, 8, 0] }}
               transition={{ repeat: Infinity, duration: 6.1, ease: 'easeInOut' }}
-              className="absolute -top-1 right-0 w-[34%] border-4 border-ink bg-charcoal shadow-2xl"
+              className="absolute -top-1 right-0 w-[34%] border-[3px] border-ink bg-charcoal shadow-2xl sm:border-4"
             >
               <Food imageKey="heroFries" priority className="aspect-square w-full" />
             </motion.div>
@@ -245,6 +250,38 @@ export function CrowdFavourites({ onJumpToCategory }) {
   )
 }
 
+/* Expandable dish description (max 2-line preview + subtle "...more" toggle) */
+function DishDescription({ description, verifyNote }) {
+  const [expanded, setExpanded] = useState(false)
+  const PREVIEW_LIMIT = 56
+
+  const needsTruncation = description.length > PREVIEW_LIMIT
+  const previewText = needsTruncation
+    ? description.slice(0, PREVIEW_LIMIT).replace(/\s+\S*$/, '')
+    : description
+
+  return (
+    <div className="mt-1 text-xs leading-snug text-white/70 sm:text-[13px] sm:leading-relaxed">
+      <p>
+        {expanded || !needsTruncation ? description : previewText}
+        {needsTruncation && (
+          <button
+            type="button"
+            aria-expanded={expanded}
+            onClick={() => setExpanded((prev) => !prev)}
+            className="ml-1 inline cursor-pointer font-semibold text-white/95 underline-offset-2 transition hover:text-gold hover:underline"
+          >
+            {expanded ? 'less' : '...more'}
+          </button>
+        )}
+      </p>
+      {expanded && verifyNote && (
+        <p className="mt-1 text-[11px] leading-snug text-white/50">{verifyNote}</p>
+      )}
+    </div>
+  )
+}
+
 /* SECTION 3 — COMPLETE DIGITAL MENU (ALL 8 OFFICIAL CATEGORIES) */
 export function MenuSection({ activeCategoryId, setActiveCategoryId, onJumpToCategory }) {
   useEffect(() => {
@@ -260,7 +297,7 @@ export function MenuSection({ activeCategoryId, setActiveCategoryId, onJumpToCat
           if (id) setActiveCategoryId(id)
         }
       },
-      { rootMargin: '-140px 0px -65% 0px', threshold: 0.01 }
+      { rootMargin: '-160px 0px -60% 0px', threshold: 0.01 }
     )
     sections.forEach((sec) => observer.observe(sec))
     return () => observer.disconnect()
@@ -277,11 +314,11 @@ export function MenuSection({ activeCategoryId, setActiveCategoryId, onJumpToCat
           />
         </Reveal>
 
-        {/* Sticky Category Quick-Jump Bar */}
-        <div className="sticky top-16 z-30 -mx-4 mt-8 border-y border-white/15 bg-ink/95 px-4 py-3 backdrop-blur-md sm:-mx-6 sm:px-6 md:top-20">
+        {/* Minimal Visual Category Navigation Bar */}
+        <div className="sticky top-16 z-30 -mx-4 mt-8 border-y border-white/10 bg-ink/95 px-4 pt-3 backdrop-blur-md sm:-mx-6 sm:px-6 md:top-20">
           <nav
             aria-label="Menu category navigation"
-            className="no-scrollbar flex gap-2 overflow-x-auto lg:flex-wrap lg:overflow-visible"
+            className="no-scrollbar flex items-stretch gap-3 overflow-x-auto sm:gap-5 lg:justify-between"
           >
             {MENU_CATEGORIES.map((cat) => {
               const isActive = activeCategoryId === cat.id
@@ -289,15 +326,26 @@ export function MenuSection({ activeCategoryId, setActiveCategoryId, onJumpToCat
                 <button
                   key={cat.id}
                   type="button"
+                  aria-current={isActive ? 'true' : undefined}
                   onClick={() => onJumpToCategory(cat.id)}
-                  className={`inline-flex min-h-10 shrink-0 cursor-pointer items-center gap-2 px-4 font-display text-sm uppercase tracking-wider transition sm:text-base ${
+                  className={`group flex shrink-0 cursor-pointer flex-col items-center gap-2 border-b-[3px] px-2 pb-2.5 transition ${
                     isActive
-                      ? 'bg-red text-white ring-2 ring-gold'
-                      : 'bg-charcoal text-white/85 hover:bg-white/15 hover:text-white'
+                      ? 'border-red text-white'
+                      : 'border-transparent text-white/65 hover:text-white'
                   }`}
                 >
-                  <span className="text-gold">{cat.number}</span>
-                  <span>{cat.name}</span>
+                  <div
+                    className={`size-12 overflow-hidden rounded-full bg-ink transition sm:size-14 ${
+                      isActive
+                        ? 'ring-2 ring-gold ring-offset-2 ring-offset-ink'
+                        : 'opacity-85 group-hover:opacity-100'
+                    }`}
+                  >
+                    <Food imageKey={cat.heroImageKey} priority className="size-full" />
+                  </div>
+                  <span className="max-w-[108px] text-center text-xs font-semibold leading-tight tracking-wide sm:max-w-[120px] sm:text-sm">
+                    {cat.name}
+                  </span>
                 </button>
               )
             })}
@@ -305,88 +353,72 @@ export function MenuSection({ activeCategoryId, setActiveCategoryId, onJumpToCat
         </div>
 
         {/* All 8 Official Categories */}
-        <div className="mt-12 space-y-16">
+        <div className="mt-10 space-y-14">
           {MENU_CATEGORIES.map((category) => (
             <div
               key={category.id}
               id={`cat-${category.id}`}
               data-category-section={category.id}
-              className="border-t-2 border-red/70 pt-10"
+              className="border-t border-white/10 pt-8"
             >
-              {/* Category Header Banner */}
-              <div className="grid items-center gap-6 lg:grid-cols-12">
-                <div className="lg:col-span-8">
-                  <div className="inline-flex items-center gap-3">
-                    <span className="grid size-10 place-items-center bg-red font-display text-xl text-white">
+              {/* Clean Category Heading */}
+              <div className="flex flex-wrap items-baseline justify-between gap-2">
+                <div>
+                  <div className="flex items-center gap-2.5">
+                    <span className="bg-red px-2 py-0.5 font-display text-sm text-white">
                       {category.number}
                     </span>
-                    <span className="font-display text-sm uppercase tracking-[0.22em] text-gold">
-                      Category {category.number}
-                    </span>
+                    <h3 className="font-display text-3xl uppercase leading-none text-white sm:text-4xl">
+                      {category.name}
+                    </h3>
                   </div>
-                  <h3 className="mt-2 font-display text-3xl uppercase leading-none text-white sm:text-5xl">
-                    {category.name}
-                  </h3>
-                  <p className="mt-2 text-base text-white/75">{category.tagline}</p>
+                  <p className="mt-1.5 text-sm text-white/65 sm:text-base">{category.tagline}</p>
                 </div>
-
-                <div className="overflow-hidden border-2 border-white/15 lg:col-span-4">
-                  <Food
-                    imageKey={category.heroImageKey}
-                    className="aspect-[16/9] w-full"
-                  />
-                </div>
+                <span className="text-xs font-semibold uppercase tracking-widest text-white/45">
+                  {category.items.length} {category.items.length === 1 ? 'item' : 'items'}
+                </span>
               </div>
 
-              {/* Category Product Cards */}
-              <div className="mt-8 grid gap-5 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">
+              {/* Compact Image-First Dish Grid (2/row mobile, 3/row wide mobile, 4/row tablet & desktop) */}
+              <div className="mt-5 grid grid-cols-2 items-start gap-x-3 gap-y-5 min-[540px]:grid-cols-3 sm:gap-x-4 sm:gap-y-6 md:grid-cols-4">
                 {category.items.map((item) => (
-                  <article
-                    key={item.id}
-                    className={`group flex flex-col overflow-hidden border bg-charcoal transition hover:border-gold ${
-                      item.recommended ? 'border-gold ring-1 ring-gold/60' : 'border-white/15'
-                    }`}
-                  >
-                    <div className="relative overflow-hidden">
+                  <article key={item.id} className="group flex flex-col">
+                    {/* Top: Consistent Food Photograph */}
+                    <div
+                      className={`relative aspect-[4/3] w-full overflow-hidden rounded-xl bg-charcoal ${
+                        item.recommended ? 'ring-1 ring-gold/75' : ''
+                      }`}
+                    >
                       <Food
                         imageKey={item.imageKey}
-                        className="aspect-[4/3] w-full transition duration-500 group-hover:scale-105"
+                        className="size-full transition duration-300 group-hover:scale-105"
                       />
-                      <span className="absolute bottom-0 left-0 bg-red px-4 py-1.5 font-display text-2xl text-white shadow-lg">
-                        {fmt(item.price)}
-                      </span>
                       {item.badge && (
                         <span
-                          className={`absolute right-3 top-3 inline-flex items-center gap-1 px-3 py-1 font-display text-xs uppercase tracking-widest shadow ${
+                          className={`absolute left-2 top-2 inline-flex items-center gap-0.5 rounded px-1.5 py-0.5 font-display text-[10px] uppercase tracking-wider sm:text-[11px] ${
                             item.badge === 'NEW'
-                              ? 'bg-red text-white ring-1 ring-white/50'
+                              ? 'bg-red text-white'
                               : 'bg-gold text-ink'
                           }`}
                         >
-                          {item.recommended && <Flame size={13} />}
+                          {item.recommended && <Flame size={10} />}
                           {item.badge}
                         </span>
                       )}
                     </div>
 
-                    <div className="flex flex-1 flex-col justify-between p-4">
-                      <div>
-                        <div className="flex items-start justify-between gap-3">
-                          <h4 className="font-display text-xl uppercase leading-tight text-white">
-                            {item.name}
-                          </h4>
-                          <span className="shrink-0 font-display text-xl text-gold">
-                            {fmt(item.price)}
-                          </span>
-                        </div>
-                        <p className="mt-2 text-sm text-white/70">{item.description}</p>
-                      </div>
-
-                      {item.recommended && (
-                        <p className="mt-3 inline-flex items-center gap-1.5 text-xs font-bold uppercase tracking-wider text-gold">
-                          <Sparkles size={14} /> Special Recommendation
-                        </p>
-                      )}
+                    {/* Below Photo: Dish Name, Price, Max 2-Line Expandable Description */}
+                    <div className="pt-2">
+                      <h4 className="font-display text-base uppercase leading-tight text-white sm:text-lg">
+                        {item.name}
+                      </h4>
+                      <p className="mt-0.5 font-display text-base text-gold sm:text-lg">
+                        {fmt(item.price)}
+                      </p>
+                      <DishDescription
+                        description={item.description}
+                        verifyNote={item.verifyNote}
+                      />
                     </div>
                   </article>
                 ))}

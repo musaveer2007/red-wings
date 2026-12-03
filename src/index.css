@@ -14,9 +14,18 @@ body {
   overflow-x: clip;
 }
 
-section[id],
-div[data-category-section] {
+section[id] {
   scroll-margin-top: 84px;
+}
+
+div[data-category-section] {
+  scroll-margin-top: 196px;
+}
+
+@media (min-width: 768px) {
+  div[data-category-section] {
+    scroll-margin-top: 212px;
+  }
 }
 
 :focus-visible {

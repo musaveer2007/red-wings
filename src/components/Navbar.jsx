@@ -39,18 +39,18 @@ export default function Navbar() {
     >
       <nav
         aria-label="Main navigation"
-        className="mx-auto flex h-16 max-w-7xl items-center justify-between px-4 sm:px-6 md:h-20"
+        className="mx-auto flex h-16 max-w-7xl items-center justify-between gap-3 px-4 sm:px-6 md:h-20"
       >
-        <a href="#home" aria-label="RED WINGS home" onClick={() => setOpen(false)}>
+        <a href="#home" aria-label="RED WINGS home" onClick={() => setOpen(false)} className="shrink-0">
           <Logo showTagline />
         </a>
 
-        <ul className="hidden items-center gap-8 md:flex">
+        <ul className="hidden items-center gap-5 md:flex lg:gap-8">
           {LINKS.map(([label, href]) => (
-            <li key={label}>
+            <li key={label} className="shrink-0">
               <a
                 href={href}
-                className="font-display text-lg uppercase tracking-wider text-white transition hover:text-gold"
+                className="whitespace-nowrap font-display text-base uppercase tracking-wider text-white transition hover:text-gold lg:text-lg"
               >
                 {label}
               </a>
@@ -58,10 +58,10 @@ export default function Navbar() {
           ))}
         </ul>
 
-        <div className="flex items-center gap-2">
+        <div className="flex shrink-0 items-center gap-2">
           <a
             href="#location"
-            className={`${BTN} hidden min-h-11 px-5 text-base md:inline-flex ${
+            className={`${BTN} hidden min-h-11 whitespace-nowrap px-4 text-sm md:inline-flex lg:px-5 lg:text-base ${
               solid
                 ? 'bg-red text-white hover:bg-gold hover:text-ink'
                 : 'bg-gold text-ink shadow-md hover:bg-white'
